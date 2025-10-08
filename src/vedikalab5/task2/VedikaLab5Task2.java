@@ -38,6 +38,42 @@ public class VedikaLab5Task2 extends Application {
         ComboBox<MenuItem> mainCourseBox = new ComboBox<>();
         ComboBox<MenuItem> dessertBox = new ComboBox<>();
         
+        //add the menuItems to the ComboBox 
+        beverageBox.getItems().addAll(
+            new MenuItem("Coffee", 2.50),
+            new MenuItem("Tea", 2.00),
+            new MenuItem("Soft Drink", 1.75),
+            new MenuItem("Water", 2.95),
+            new MenuItem("Milk", 1.50),
+            new MenuItem("Juice", 2.50)
+        );
+        
+          appetizerBox.getItems().addAll(
+            new MenuItem("Soup", 4.50),
+            new MenuItem("Salad", 3.75),
+            new MenuItem("Spring Rolls", 5.25),
+            new MenuItem("Garlic Bread", 3.00),
+            new MenuItem("Chips and Salsa", 6.95)
+        );
+          
+        mainCourseBox.getItems().addAll(
+            new MenuItem("Steak", 15.00),
+            new MenuItem("Grilled Chicken", 13.50),
+            new MenuItem("Chicken Alfredo", 13.95),
+            new MenuItem("Turkey Club", 11.90),
+            new MenuItem("Shrimp Scampi", 18.99),
+            new MenuItem("Pasta", 11.75),
+            new MenuItem("Fish and Chips", 12.25)
+        );
+
+        dessertBox.getItems().addAll(
+            new MenuItem("Apple Pie", 5.95),
+            new MenuItem("Carrot Cake", 4.50),
+            new MenuItem("Mud Pie", 4.75),
+            new MenuItem("Pudding", 3.25),
+            new MenuItem("Apple Crisp", 5.98)
+        );
+          
         
         Label tipTextLabel = new Label("Tip (0% - 20%):");
         Slider tipSlider = new Slider(0, 20, 0);
