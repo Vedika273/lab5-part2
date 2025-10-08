@@ -5,7 +5,9 @@
 package vedikalab5.task2;
 
 import javafx.application.Application;
+import javafx.scene.control.Button;
 import javafx.scene.control.ComboBox;
+import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
 /**
@@ -28,6 +30,16 @@ public class VedikaLab5Task2 extends Application {
         ComboBox<MenuItem> appetizerBox = new ComboBox<>();
         ComboBox<MenuItem> mainCourseBox = new ComboBox<>();
         ComboBox<MenuItem> dessertBox = new ComboBox<>();
+        
+        //labels 
+        Label subtotalLabel = new Label("Subtotal: $0.00");
+        Label taxLabel = new Label("Tax (7%): $0.00");
+        Label tipLabel = new Label("Tip: $0.00");
+        Label totalLabel = new Label("Total: $0.00");
+
+        // Clear button
+        Button clearButton = new Button("Clear Bill");
+        
         
         
         
